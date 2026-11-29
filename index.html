@@ -3,257 +3,242 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0c1222">
-<title>Mehmet Sefa Cihan | Akademik Web Sitesi</title>
-<meta name="description" content="Dr. Öğr. Üyesi Mehmet Sefa Cihan'ın akademik web sitesi. Matematik, grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi.">
+<meta name="theme-color" content="#f5f7fb">
+<title>Dr. Öğr. Üyesi Mehmet Sefa Cihan</title>
+<meta name="description" content="Mehmet Sefa Cihan akademik web sitesi — Matematik, grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi.">
 <style>
 :root{
-  --bg:#0c1222;--bg2:#10182b;--card:#141d32;--card2:#18233b;
-  --text:#f7f9fc;--muted:#9da9bf;--line:rgba(255,255,255,.09);
-  --accent:#8bb5ff;--accent2:#8ff2d1;--max:1180px;--radius:26px;
+  --bg:#f5f7fb; --paper:#ffffff; --ink:#101828; --muted:#667085;
+  --line:#e6eaf0; --navy:#173b6c; --blue:#315efb; --mint:#0f9f83;
+  --soft:#eef3ff; --soft2:#edf9f6; --shadow:0 20px 60px rgba(24,39,75,.08);
+  --max:1180px; --r:28px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0;color:var(--text);
-  font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
-  background:
-    radial-gradient(circle at 15% 0%,rgba(95,113,255,.17),transparent 30%),
-    radial-gradient(circle at 90% 5%,rgba(80,255,190,.08),transparent 25%),
-    linear-gradient(180deg,var(--bg),#0a0f1d 65%);
-}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 a{color:inherit}
-.wrap{max-width:var(--max);margin:auto;padding:0 24px}
-.header{position:sticky;top:0;z-index:50;background:rgba(12,18,34,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-weight:800;letter-spacing:-.03em;text-decoration:none;font-size:19px}
-.menu{display:flex;gap:18px;align-items:center}
-.menu a{text-decoration:none;color:var(--muted);font-size:13px}
-.menu a:hover{color:var(--text)}
-.controls{display:flex;gap:8px}
-.ctrl{border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:8px 11px;font-size:12px;cursor:pointer}
-.hero{padding:82px 0 42px}
-.kicker{display:flex;align-items:center;gap:9px;color:var(--accent2);text-transform:uppercase;letter-spacing:.1em;font-weight:800;font-size:12px}
-.kicker i{width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 18px currentColor}
-.hero h1{font-size:clamp(58px,10vw,118px);line-height:.87;letter-spacing:-.07em;margin:20px 0 26px}
-.hero p{max-width:860px;color:var(--muted);font-size:clamp(20px,2.2vw,28px);line-height:1.45;margin:0}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.chip{border:1px solid var(--line);border-radius:999px;padding:10px 14px;text-decoration:none;font-size:13px;background:rgba(255,255,255,.02)}
-.chip:hover{border-color:rgba(139,181,255,.45)}
-.section{padding:28px 0 10px}
+.container{max-width:var(--max);margin:auto;padding:0 24px}
+header{position:sticky;top:0;z-index:50;background:rgba(245,247,251,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+.brand{text-decoration:none;font-weight:800;letter-spacing:-.03em}
+.links{display:flex;gap:22px;align-items:center}
+.links a{text-decoration:none;font-size:13px;color:var(--muted);font-weight:600}
+.links a:hover{color:var(--blue)}
+.lang{border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 11px;cursor:pointer;font-size:12px}
+.hero{padding:64px 0 28px}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:24px;align-items:stretch}
+.hero-main{background:var(--paper);border:1px solid var(--line);border-radius:34px;padding:44px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.math-bg{position:absolute;right:-40px;top:-30px;font-family:Georgia,serif;font-size:160px;color:#eef2f8;transform:rotate(-8deg);user-select:none}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.14em;font-weight:800;color:var(--mint);margin-bottom:18px;position:relative}
+.hero h1{font-size:clamp(54px,8vw,104px);line-height:.9;letter-spacing:-.065em;margin:0 0 24px;position:relative}
+.hero .intro{font-size:clamp(19px,2vw,26px);line-height:1.5;color:var(--muted);max-width:760px;position:relative}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;position:relative}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border-radius:999px;padding:11px 15px;font-size:13px;font-weight:700}
+.btn.primary{background:var(--navy);color:white}
+.btn.secondary{background:var(--soft);color:var(--navy)}
+.profile-card{background:linear-gradient(155deg,#173b6c,#244f88);color:white;border-radius:34px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;min-height:100%;box-shadow:var(--shadow)}
+.monogram{width:120px;height:120px;border-radius:30px;background:rgba(255,255,255,.12);display:grid;place-items:center;font-size:42px;font-weight:800;letter-spacing:-.06em;border:1px solid rgba(255,255,255,.18)}
+.profile-card h2{font-size:24px;margin:24px 0 8px}
+.profile-card p{color:rgba(255,255,255,.72);line-height:1.6;margin:0}
+.profile-links{display:grid;gap:9px;margin-top:24px}
+.profile-links a{text-decoration:none;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);padding:11px 13px;border-radius:14px;font-size:13px}
+.section{padding:30px 0 10px}
 .section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:16px}
-.section-head h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.05em;margin:0}
+.section-head h2{font-size:clamp(34px,5vw,56px);letter-spacing:-.05em;margin:0}
 .section-head p{margin:0;color:var(--muted);font-size:14px}
-.bento{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}
-.card{border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,var(--card),var(--bg2));padding:26px}
-.card h3{margin:0 0 15px;font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--accent)}
-.card .lead{font-size:clamp(28px,3vw,43px);line-height:1.08;letter-spacing:-.04em;margin:0}
+.focus-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;box-shadow:var(--shadow)}
+.card h3{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--blue);margin:0 0 18px}
+.lead{font-size:clamp(28px,3.4vw,42px);line-height:1.08;letter-spacing:-.04em;margin:0}
 .card p{color:var(--muted);line-height:1.7}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.tag{padding:8px 11px;border:1px solid var(--line);border-radius:999px;background:var(--card2);font-size:12px}
-.quick-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.quick{min-height:150px;border:1px solid var(--line);background:var(--card2);border-radius:20px;padding:18px;text-decoration:none;display:flex;flex-direction:column;justify-content:space-between}
-.quick small{color:var(--muted)}
-.quick strong{font-size:18px}
+.tag{background:#f2f5fa;border:1px solid var(--line);border-radius:999px;padding:8px 11px;font-size:12px}
+.portal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.portal{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px;text-decoration:none;min-height:170px;display:flex;flex-direction:column;justify-content:space-between;transition:.2s}
+.portal:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.icon{width:44px;height:44px;border-radius:14px;background:var(--soft);display:grid;place-items:center;color:var(--blue);font-weight:800}
+.portal h3{margin:28px 0 4px;font-size:20px}
+.portal p{margin:0;color:var(--muted);font-size:13px}
 .course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.course{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:22px}
-.course span{font-size:12px;color:var(--accent);font-weight:700}
-.course h3{font-size:21px;letter-spacing:-.02em;margin:10px 0 8px}
-.course p{color:var(--muted);font-size:14px;line-height:1.5;margin:0 0 16px}
-.course a{text-decoration:none;font-size:12px;color:var(--accent2)}
-.pub-list,.notice-list{display:grid;gap:12px}
-.pub,.notice{display:grid;grid-template-columns:70px 1fr auto;gap:18px;border:1px solid var(--line);border-radius:22px;background:var(--card);padding:20px}
-.pub .year,.notice .date{color:var(--accent);font-weight:800}
-.pub h3,.notice h3{margin:0 0 7px;font-size:19px;line-height:1.3}
-.pub p,.notice p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
-.pub a{align-self:start;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:8px 10px;font-size:12px}
+.course{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px}
+.course .type{font-size:12px;color:var(--mint);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+.course h3{font-size:21px;margin:12px 0 8px}
+.course p{font-size:14px;color:var(--muted);line-height:1.55}
+.mini-links{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.mini-links a{font-size:12px;text-decoration:none;background:#f4f6fa;border-radius:999px;padding:7px 9px}
+.pub-list{display:grid;gap:12px}
+.pub{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px;display:grid;grid-template-columns:72px 1fr auto;gap:18px}
+.year{font-weight:800;color:var(--blue)}
+.pub h3{margin:0 0 6px;font-size:19px;line-height:1.3}
+.pub p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+.pub a{text-decoration:none;align-self:start;border:1px solid var(--line);border-radius:999px;padding:8px 10px;font-size:12px;color:var(--blue)}
 .cv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.cv-box{border:1px solid var(--line);border-radius:22px;background:var(--card);padding:22px}
-.cv-box h3{margin:0 0 10px;font-size:20px}
-.cv-box p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
-.schedule{overflow-x:auto;border:1px solid var(--line);border-radius:22px;background:var(--card)}
-table{width:100%;border-collapse:collapse;min-width:680px}
-th,td{padding:16px 18px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
-th{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
-td{color:var(--muted)}
-.contact{margin:30px 0 70px;border:1px solid var(--line);border-radius:30px;background:linear-gradient(135deg,var(--card),rgba(139,181,255,.08));padding:30px;display:flex;align-items:end;justify-content:space-between;gap:24px}
-.contact h2{font-size:clamp(38px,5vw,64px);line-height:.98;letter-spacing:-.05em;margin:0 0 12px}
-.contact p{margin:0;color:var(--muted)}
-.contact a{text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 15px;white-space:nowrap}
-footer{border-top:1px solid var(--line);padding:25px 0 40px;color:var(--muted);font-size:12px}
-.placeholder{opacity:.72}
-.hidden-en{display:none}
+.cv{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:22px}
+.cv h3{margin:0 0 10px}
+.cv p{margin:0;color:var(--muted);line-height:1.6;font-size:14px}
+.notice{background:var(--soft2);border:1px solid #d6eee7;border-radius:22px;padding:22px}
+.notice strong{color:#0d7d69}
+.notice h3{margin:8px 0;font-size:22px}
+.notice p{margin:0;color:var(--muted);line-height:1.6}
+.schedule{overflow-x:auto;background:var(--paper);border:1px solid var(--line);border-radius:22px}
+table{border-collapse:collapse;width:100%;min-width:680px}
+th,td{padding:15px 18px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--blue)}
+td{font-size:14px;color:var(--muted)}
+.contact{margin:34px 0 70px;background:linear-gradient(135deg,#173b6c,#315efb);color:white;border-radius:32px;padding:32px;display:flex;justify-content:space-between;align-items:end;gap:22px}
+.contact h2{font-size:clamp(38px,5vw,62px);line-height:.98;letter-spacing:-.05em;margin:0 0 10px}
+.contact p{margin:0;color:rgba(255,255,255,.72)}
+.contact a{background:white;color:var(--navy);padding:12px 16px;border-radius:999px;text-decoration:none;font-weight:700;white-space:nowrap}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:12px}
+.placeholder{opacity:.65}
 @media(max-width:920px){
-  .menu a{display:none}
-  .bento{grid-template-columns:1fr}
+  .hero-grid,.focus-grid{grid-template-columns:1fr}
+  .portal-grid{grid-template-columns:1fr 1fr}
   .course-grid,.cv-grid{grid-template-columns:1fr}
+  .links a{display:none}
 }
-@media(max-width:650px){
-  .hero{padding-top:54px}
-  .quick-grid{grid-template-columns:1fr}
-  .pub,.notice{grid-template-columns:52px 1fr}
+@media(max-width:620px){
+  .hero-main{padding:28px}
+  .hero{padding-top:42px}
+  .portal-grid{grid-template-columns:1fr}
+  .pub{grid-template-columns:54px 1fr}
   .pub>a{grid-column:2}
   .contact{flex-direction:column;align-items:flex-start}
 }
 </style>
 </head>
 <body>
-<header class="header">
-  <div class="wrap nav">
+<header>
+  <div class="container nav">
     <a class="brand" href="#top">Mehmet Sefa Cihan</a>
-    <div class="menu">
+    <nav class="links">
       <a href="#courses" data-tr="Dersler" data-en="Courses">Dersler</a>
       <a href="#cv" data-tr="Akademik CV" data-en="Academic CV">Akademik CV</a>
-      <a href="#schedule" data-tr="Ders Programı" data-en="Schedule">Ders Programı</a>
+      <a href="#schedule" data-tr="Program" data-en="Schedule">Program</a>
       <a href="#announcements" data-tr="Duyurular" data-en="Announcements">Duyurular</a>
       <a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a>
-    </div>
-    <div class="controls">
-      <button class="ctrl" id="langBtn" onclick="toggleLang()">EN</button>
-    </div>
+    </nav>
+    <button class="lang" id="langBtn" onclick="toggleLang()">EN</button>
   </div>
 </header>
 
 <main id="top">
-<section class="wrap hero">
-  <div class="kicker"><i></i><span data-tr="Akademik Araştırma · Ders · Danışmanlık" data-en="Research · Teaching · Academic Collaboration">Akademik Araştırma · Ders · Danışmanlık</span></div>
-  <h1>Mehmet Sefa<br>Cihan</h1>
-  <p data-tr="Dr. Öğretim Üyesi · Sivas Cumhuriyet Üniversitesi, Matematik Bölümü. Grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi üzerine çalışıyorum."
-     data-en="Assistant Professor · Department of Mathematics, Sivas Cumhuriyet University. I work on group theory, graph theory, digraph groups, cryptography and coding theory.">
-     Dr. Öğretim Üyesi · Sivas Cumhuriyet Üniversitesi, Matematik Bölümü. Grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi üzerine çalışıyorum.
-  </p>
-  <div class="hero-actions">
-    <a class="chip" href="#contact" data-tr="İletişime Geç" data-en="Contact Me">İletişime Geç</a>
-    <a class="chip" href="#announcements" data-tr="Duyurulara Git" data-en="View Announcements">Duyurulara Git</a>
-    <a class="chip" href="#schedule" data-tr="Ders Programı" data-en="Course Schedule">Ders Programı</a>
+<section class="container hero">
+  <div class="hero-grid">
+    <div class="hero-main">
+      <div class="math-bg">∑ Γ</div>
+      <div class="kicker" data-tr="Matematik · Araştırma · Eğitim" data-en="Mathematics · Research · Teaching">Matematik · Araştırma · Eğitim</div>
+      <h1>Mehmet Sefa<br>Cihan</h1>
+      <p class="intro" data-tr="Dr. Öğretim Üyesi · Sivas Cumhuriyet Üniversitesi Matematik Bölümü. Grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi üzerine çalışıyorum."
+         data-en="Assistant Professor · Department of Mathematics, Sivas Cumhuriyet University. I work on group theory, graph theory, digraph groups, cryptography and coding theory.">
+         Dr. Öğretim Üyesi · Sivas Cumhuriyet Üniversitesi Matematik Bölümü. Grup teorisi, graf teorisi, digraf grupları, şifreleme ve kodlama teorisi üzerine çalışıyorum.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="#research" data-tr="Araştırmalarımı Gör" data-en="Explore Research">Araştırmalarımı Gör</a>
+        <a class="btn secondary" href="#courses" data-tr="Derslere Git" data-en="View Courses">Derslere Git</a>
+      </div>
+    </div>
+
+    <aside class="profile-card">
+      <div>
+        <div class="monogram">MSC</div>
+        <h2>Dr. Öğr. Üyesi</h2>
+        <p data-tr="Cebir ve Sayı Teorisi · Matematik Bölümü" data-en="Algebra and Number Theory · Department of Mathematics">Cebir ve Sayı Teorisi · Matematik Bölümü</p>
+      </div>
+      <div class="profile-links">
+        <a href="https://avesis.cumhuriyet.edu.tr/msefacihan" target="_blank">AVESİS ↗</a>
+        <a href="https://orcid.org/0000-0002-4303-9023" target="_blank">ORCID ↗</a>
+        <a href="mailto:msefacihan@cumhuriyet.edu.tr">msefacihan@cumhuriyet.edu.tr</a>
+      </div>
+    </aside>
   </div>
 </section>
 
-<section class="wrap section">
-  <div class="bento">
+<section class="container section">
+  <div class="portal-grid">
+    <a class="portal" href="#courses"><div class="icon">01</div><div><h3 data-tr="Dersler" data-en="Courses">Dersler</h3><p data-tr="Notlar, ödevler ve kaynaklar" data-en="Notes, assignments and resources">Notlar, ödevler ve kaynaklar</p></div></a>
+    <a class="portal" href="#cv"><div class="icon">02</div><div><h3 data-tr="Akademik CV" data-en="Academic CV">Akademik CV</h3><p data-tr="Eğitim, yayınlar ve projeler" data-en="Education, publications and projects">Eğitim, yayınlar ve projeler</p></div></a>
+    <a class="portal" href="#schedule"><div class="icon">03</div><div><h3 data-tr="Ders Programı" data-en="Schedule">Ders Programı</h3><p data-tr="Haftalık ders çizelgesi" data-en="Weekly teaching schedule">Haftalık ders çizelgesi</p></div></a>
+    <a class="portal" href="#announcements"><div class="icon">04</div><div><h3 data-tr="Duyurular" data-en="Announcements">Duyurular</h3><p data-tr="Güncellemeler ve tarihler" data-en="Updates and important dates">Güncellemeler ve tarihler</p></div></a>
+  </div>
+</section>
+
+<section id="research" class="container section">
+  <div class="section-head"><h2 data-tr="Araştırma" data-en="Research">Araştırma</h2><p data-tr="Çalışma alanlarım" data-en="Research interests">Çalışma alanlarım</p></div>
+  <div class="focus-grid">
     <div class="card">
       <h3 data-tr="Araştırma Odağı" data-en="Research Focus">Araştırma Odağı</h3>
-      <p class="lead" data-tr="Cebirsel yapılar ile yönlendirilmiş graflar arasındaki ilişkileri inceliyorum."
-         data-en="I study interactions between algebraic structures and directed graphs.">
-         Cebirsel yapılar ile yönlendirilmiş graflar arasındaki ilişkileri inceliyorum.
+      <p class="lead" data-tr="Cebirsel yapılar ile yönlendirilmiş graflar arasındaki ilişkilere odaklanıyorum."
+         data-en="I focus on interactions between algebraic structures and directed graphs.">
+         Cebirsel yapılar ile yönlendirilmiş graflar arasındaki ilişkilere odaklanıyorum.
       </p>
-      <p data-tr="Özellikle grup sunumları, digraf grupları, kombinatoryal grup teorisi, sonluluk ve rank problemleri üzerine çalışıyorum. Şifreleme ve kodlama teorisi de akademik ilgi alanlarım arasında."
-         data-en="My work focuses on group presentations, digraph groups, combinatorial group theory, finiteness and rank problems. Cryptography and coding theory are also among my academic interests.">
-         Özellikle grup sunumları, digraf grupları, kombinatoryal grup teorisi, sonluluk ve rank problemleri üzerine çalışıyorum. Şifreleme ve kodlama teorisi de akademik ilgi alanlarım arasında.
+      <p data-tr="Grup sunumları, digraf grupları, sonluluk, rank ve kombinatoryal grup teorisi problemleri çalışmalarımın merkezinde yer alıyor."
+         data-en="Group presentations, digraph groups, finiteness, rank and combinatorial group theory are central to my research.">
+         Grup sunumları, digraf grupları, sonluluk, rank ve kombinatoryal grup teorisi problemleri çalışmalarımın merkezinde yer alıyor.
       </p>
       <div class="tags">
         <span class="tag">Group Theory</span><span class="tag">Graph Theory</span><span class="tag">Digraph Groups</span>
         <span class="tag">Combinatorial Group Theory</span><span class="tag">Cryptography</span><span class="tag">Coding Theory</span>
       </div>
     </div>
-    <div class="quick-grid">
-      <a class="quick" href="https://avesis.cumhuriyet.edu.tr/msefacihan" target="_blank"><small>Academic profile</small><strong>AVESİS ↗</strong></a>
-      <a class="quick" href="https://orcid.org/0000-0002-4303-9023" target="_blank"><small>Research identity</small><strong>ORCID ↗</strong></a>
-      <a class="quick" href="https://repository.essex.ac.uk/33375/" target="_blank"><small data-tr="Doktora tezi" data-en="Doctoral thesis">Doktora tezi</small><strong data-tr="Tez ↗" data-en="Thesis ↗">Tez ↗</strong></a>
-      <a class="quick" href="mailto:msefacihan@cumhuriyet.edu.tr"><small>Email</small><strong>İletişim ↗</strong></a>
+    <div class="card">
+      <h3 data-tr="Hızlı Bilgi" data-en="Quick Info">Hızlı Bilgi</h3>
+      <p><strong data-tr="Kurum:" data-en="Institution:">Kurum:</strong> Sivas Cumhuriyet Üniversitesi</p>
+      <p><strong data-tr="Bölüm:" data-en="Department:">Bölüm:</strong> Matematik</p>
+      <p><strong data-tr="Alan:" data-en="Field:">Alan:</strong> Cebir ve Sayı Teorisi</p>
+      <p><strong>ORCID:</strong> 0000-0002-4303-9023</p>
     </div>
   </div>
 </section>
 
-<section id="courses" class="wrap section">
-  <div class="section-head">
-    <h2 data-tr="Dersler" data-en="Courses">Dersler</h2>
-    <p data-tr="Ders materyalleri zamanla eklenecek" data-en="Course materials will be added over time">Ders materyalleri zamanla eklenecek</p>
-  </div>
+<section id="courses" class="container section">
+  <div class="section-head"><h2 data-tr="Dersler" data-en="Courses">Dersler</h2><p data-tr="İçerikler zamanla doldurulacak" data-en="Content will be added over time">İçerikler zamanla doldurulacak</p></div>
   <div class="course-grid">
-    <article class="course">
-      <span data-tr="Lisans" data-en="Undergraduate">Lisans</span>
-      <h3 class="placeholder" data-tr="Ders 1" data-en="Course 1">Ders 1</h3>
-      <p data-tr="Ders planı, notlar, ödevler ve duyurular burada paylaşılacak." data-en="Syllabus, notes, assignments and announcements will be shared here.">Ders planı, notlar, ödevler ve duyurular burada paylaşılacak.</p>
-      <a href="#announcements" data-tr="Ders duyuruları →" data-en="Course announcements →">Ders duyuruları →</a>
-    </article>
-    <article class="course">
-      <span data-tr="Lisans / Lisansüstü" data-en="Undergraduate / Graduate">Lisans / Lisansüstü</span>
-      <h3 class="placeholder" data-tr="Ders 2" data-en="Course 2">Ders 2</h3>
-      <p data-tr="İçerik ve materyaller dönem bilgileri netleştikçe eklenecek." data-en="Content and materials will be added as semester details are finalized.">İçerik ve materyaller dönem bilgileri netleştikçe eklenecek.</p>
-      <a href="#announcements" data-tr="Ders duyuruları →" data-en="Course announcements →">Ders duyuruları →</a>
-    </article>
-    <article class="course">
-      <span data-tr="Lisansüstü" data-en="Graduate">Lisansüstü</span>
-      <h3 class="placeholder" data-tr="Ders 3" data-en="Course 3">Ders 3</h3>
-      <p data-tr="Kaynaklar, ödevler ve ek notlar bu bölümden erişilebilir olacak." data-en="Resources, assignments and supplementary notes will be available here.">Kaynaklar, ödevler ve ek notlar bu bölümden erişilebilir olacak.</p>
-      <a href="#announcements" data-tr="Ders duyuruları →" data-en="Course announcements →">Ders duyuruları →</a>
-    </article>
+    <div class="course"><div class="type" data-tr="Lisans" data-en="Undergraduate">Lisans</div><h3 class="placeholder">Ders 1</h3><p data-tr="Ders notları, haftalık plan, ödevler ve ek kaynaklar burada yer alacak." data-en="Notes, weekly plan, assignments and supplementary resources will appear here.">Ders notları, haftalık plan, ödevler ve ek kaynaklar burada yer alacak.</p><div class="mini-links"><a href="#">Ders planı</a><a href="#announcements">Duyurular</a><a href="#">Ödevler</a></div></div>
+    <div class="course"><div class="type" data-tr="Lisans / Lisansüstü" data-en="Undergraduate / Graduate">Lisans / Lisansüstü</div><h3 class="placeholder">Ders 2</h3><p data-tr="Kaynaklar ve materyaller dönem bilgileri netleştikçe eklenecek." data-en="Resources and materials will be added as semester details are finalized.">Kaynaklar ve materyaller dönem bilgileri netleştikçe eklenecek.</p><div class="mini-links"><a href="#">Ders planı</a><a href="#announcements">Duyurular</a><a href="#">Ödevler</a></div></div>
+    <div class="course"><div class="type" data-tr="Lisansüstü" data-en="Graduate">Lisansüstü</div><h3 class="placeholder">Ders 3</h3><p data-tr="Ders içeriği, ödevler ve akademik kaynaklar bu bölümden erişilebilir olacak." data-en="Course content, assignments and academic resources will be available here.">Ders içeriği, ödevler ve akademik kaynaklar bu bölümden erişilebilir olacak.</p><div class="mini-links"><a href="#">Ders planı</a><a href="#announcements">Duyurular</a><a href="#">Ödevler</a></div></div>
   </div>
 </section>
 
-<section id="cv" class="wrap section">
-  <div class="section-head">
-    <h2 data-tr="Akademik CV" data-en="Academic CV">Akademik CV</h2>
-    <p data-tr="Eğitim, yayınlar, projeler ve faaliyetler" data-en="Education, publications, projects and activities">Eğitim, yayınlar, projeler ve faaliyetler</p>
-  </div>
+<section id="cv" class="container section">
+  <div class="section-head"><h2 data-tr="Akademik CV" data-en="Academic CV">Akademik CV</h2><p data-tr="Eğitim ve akademik çalışmalar" data-en="Education and academic work">Eğitim ve akademik çalışmalar</p></div>
   <div class="cv-grid">
-    <div class="cv-box">
-      <h3 data-tr="Eğitim" data-en="Education">Eğitim</h3>
-      <p>PhD · University of Essex<br>MSc · University of Essex<br><span data-tr="Lisans · Sakarya Üniversitesi" data-en="BSc · Sakarya University">Lisans · Sakarya Üniversitesi</span></p>
-    </div>
-    <div class="cv-box">
-      <h3 data-tr="Yayınlar" data-en="Publications">Yayınlar</h3>
-      <p data-tr="Seçili yayınlar aşağıda listelenmiştir. Tam yayın listesi zamanla ayrı bir sayfaya taşınabilir." data-en="Selected publications are listed below. The full list can later be moved to a separate page.">Seçili yayınlar aşağıda listelenmiştir. Tam yayın listesi zamanla ayrı bir sayfaya taşınabilir.</p>
-    </div>
-    <div class="cv-box">
-      <h3 data-tr="Projeler" data-en="Projects">Projeler</h3>
-      <p class="placeholder" data-tr="BAP, TÜBİTAK ve ortak araştırma projeleri bu bölümde paylaşılacak." data-en="BAP, TÜBİTAK and collaborative research projects will be listed here.">BAP, TÜBİTAK ve ortak araştırma projeleri bu bölümde paylaşılacak.</p>
-    </div>
+    <div class="cv"><h3 data-tr="Eğitim" data-en="Education">Eğitim</h3><p>PhD · University of Essex<br>MSc · University of Essex<br><span data-tr="Lisans · Sakarya Üniversitesi" data-en="BSc · Sakarya University">Lisans · Sakarya Üniversitesi</span></p></div>
+    <div class="cv"><h3 data-tr="Yayınlar" data-en="Publications">Yayınlar</h3><p data-tr="Seçili çalışmalar aşağıda yer alıyor. Tam liste daha sonra ayrı bir yayın sayfasına taşınabilir." data-en="Selected work appears below. The full list can later be moved to a dedicated publications page.">Seçili çalışmalar aşağıda yer alıyor. Tam liste daha sonra ayrı bir yayın sayfasına taşınabilir.</p></div>
+    <div class="cv"><h3 data-tr="Projeler" data-en="Projects">Projeler</h3><p class="placeholder" data-tr="BAP, TÜBİTAK ve ortak araştırma projeleri zamanla bu alana eklenecek." data-en="BAP, TÜBİTAK and collaborative research projects will be added here over time.">BAP, TÜBİTAK ve ortak araştırma projeleri zamanla bu alana eklenecek.</p></div>
   </div>
 </section>
 
-<section class="wrap section">
-  <div class="section-head">
-    <h2 data-tr="Seçili Yayınlar" data-en="Selected Publications">Seçili Yayınlar</h2>
-    <p data-tr="Güncel çalışmalar" data-en="Recent work">Güncel çalışmalar</p>
-  </div>
+<section class="container section">
+  <div class="section-head"><h2 data-tr="Seçili Yayınlar" data-en="Selected Publications">Seçili Yayınlar</h2><p data-tr="Güncel çalışmalar" data-en="Recent work">Güncel çalışmalar</p></div>
   <div class="pub-list">
-    <article class="pub"><div class="year">2025</div><div><h3>Digraph Groups Without Leaf Having An Arc Count One Greater Than Their Vertex</h3><p>Cumhuriyet Science Journal, 46(2), 410–423</p></div><a href="https://doi.org/10.17776/csj.1656241" target="_blank">DOI ↗</a></article>
-    <article class="pub"><div class="year">2024</div><div><h3>Strong Digraph Groups</h3><p>with Gerald Williams · Canadian Mathematical Bulletin, 67(4), 991–1000</p></div><a href="https://doi.org/10.4153/S0008439524000390" target="_blank">DOI ↗</a></article>
-    <article class="pub"><div class="year">2024</div><div><h3>Finite groups defined by presentations in which each defining relator involves exactly two generators</h3><p>with Gerald Williams · Journal of Pure and Applied Algebra, 228(4), 107499</p></div><a href="https://doi.org/10.1016/j.jpaa.2023.107499" target="_blank">DOI ↗</a></article>
-    <article class="pub"><div class="year">2022</div><div><h3>Digraph groups corresponding to digraphs with one more vertex than arcs</h3><p>European Journal of Science and Technology, 41, 31–35</p></div><a href="https://doi.org/10.31590/ejosat.1189983" target="_blank">DOI ↗</a></article>
+    <div class="pub"><div class="year">2025</div><div><h3>Digraph Groups Without Leaf Having An Arc Count One Greater Than Their Vertex</h3><p>Cumhuriyet Science Journal, 46(2), 410–423</p></div><a href="https://doi.org/10.17776/csj.1656241" target="_blank">DOI ↗</a></div>
+    <div class="pub"><div class="year">2024</div><div><h3>Strong Digraph Groups</h3><p>with Gerald Williams · Canadian Mathematical Bulletin, 67(4), 991–1000</p></div><a href="https://doi.org/10.4153/S0008439524000390" target="_blank">DOI ↗</a></div>
+    <div class="pub"><div class="year">2024</div><div><h3>Finite groups defined by presentations in which each defining relator involves exactly two generators</h3><p>with Gerald Williams · Journal of Pure and Applied Algebra, 228(4), 107499</p></div><a href="https://doi.org/10.1016/j.jpaa.2023.107499" target="_blank">DOI ↗</a></div>
+    <div class="pub"><div class="year">2022</div><div><h3>Digraph groups corresponding to digraphs with one more vertex than arcs</h3><p>European Journal of Science and Technology, 41, 31–35</p></div><a href="https://doi.org/10.31590/ejosat.1189983" target="_blank">DOI ↗</a></div>
   </div>
 </section>
 
-<section id="schedule" class="wrap section">
-  <div class="section-head">
-    <h2 data-tr="Ders Programı" data-en="Course Schedule">Ders Programı</h2>
-    <p data-tr="Dönem bilgileri sonradan doldurulacak" data-en="Semester details will be added later">Dönem bilgileri sonradan doldurulacak</p>
-  </div>
+<section id="schedule" class="container section">
+  <div class="section-head"><h2 data-tr="Ders Programı" data-en="Course Schedule">Ders Programı</h2><p data-tr="Dönem bilgileri daha sonra eklenecek" data-en="Semester details will be added later">Dönem bilgileri daha sonra eklenecek</p></div>
   <div class="schedule">
-    <table>
-      <thead><tr><th data-tr="Gün" data-en="Day">Gün</th><th data-tr="Saat" data-en="Time">Saat</th><th data-tr="Ders" data-en="Course">Ders</th><th data-tr="Derslik" data-en="Room">Derslik</th></tr></thead>
-      <tbody>
-        <tr><td class="placeholder">—</td><td class="placeholder">—</td><td class="placeholder" data-tr="Daha sonra eklenecek" data-en="To be added">Daha sonra eklenecek</td><td class="placeholder">—</td></tr>
-        <tr><td class="placeholder">—</td><td class="placeholder">—</td><td class="placeholder" data-tr="Daha sonra eklenecek" data-en="To be added">Daha sonra eklenecek</td><td class="placeholder">—</td></tr>
-      </tbody>
-    </table>
+    <table><thead><tr><th data-tr="Gün" data-en="Day">Gün</th><th data-tr="Saat" data-en="Time">Saat</th><th data-tr="Ders" data-en="Course">Ders</th><th data-tr="Derslik" data-en="Room">Derslik</th></tr></thead>
+    <tbody><tr><td>—</td><td>—</td><td class="placeholder" data-tr="Daha sonra eklenecek" data-en="To be added">Daha sonra eklenecek</td><td>—</td></tr><tr><td>—</td><td>—</td><td class="placeholder" data-tr="Daha sonra eklenecek" data-en="To be added">Daha sonra eklenecek</td><td>—</td></tr></tbody></table>
   </div>
 </section>
 
-<section id="announcements" class="wrap section">
-  <div class="section-head">
-    <h2 data-tr="Duyurular" data-en="Announcements">Duyurular</h2>
-    <p data-tr="Güncellemeler ve önemli tarihler" data-en="Updates and important dates">Güncellemeler ve önemli tarihler</p>
-  </div>
-  <div class="notice-list">
-    <article class="notice"><div class="date">Yeni</div><div><h3 data-tr="Akademik web sitesi yayında" data-en="Academic website is live">Akademik web sitesi yayında</h3><p data-tr="Site içerikleri aşamalı olarak güncellenecek; ders materyalleri, duyurular ve akademik belgeler zamanla eklenecek." data-en="The website will be updated gradually with course materials, announcements and academic documents.">Site içerikleri aşamalı olarak güncellenecek; ders materyalleri, duyurular ve akademik belgeler zamanla eklenecek.</p></div><div></div></article>
-  </div>
+<section id="announcements" class="container section">
+  <div class="section-head"><h2 data-tr="Duyurular" data-en="Announcements">Duyurular</h2><p data-tr="Güncellemeler ve önemli tarihler" data-en="Updates and important dates">Güncellemeler ve önemli tarihler</p></div>
+  <div class="notice"><strong>YENİ</strong><h3 data-tr="Akademik web sitesi yayında" data-en="Academic website is live">Akademik web sitesi yayında</h3><p data-tr="Ders materyalleri, duyurular, akademik belgeler ve yeni çalışmalar zamanla bu siteye eklenecek." data-en="Course materials, announcements, academic documents and new work will be added to this site over time.">Ders materyalleri, duyurular, akademik belgeler ve yeni çalışmalar zamanla bu siteye eklenecek.</p></div>
 </section>
 
-<section id="contact" class="wrap contact">
-  <div>
-    <h2 data-tr="İletişim" data-en="Contact">İletişim</h2>
-    <p data-tr="Akademik iş birliği, proje ve araştırma iletişimi için e-posta üzerinden ulaşabilirsiniz." data-en="For academic collaboration, projects and research inquiries, please contact me by email.">Akademik iş birliği, proje ve araştırma iletişimi için e-posta üzerinden ulaşabilirsiniz.</p>
-  </div>
+<section id="contact" class="container contact">
+  <div><h2 data-tr="İletişim" data-en="Contact">İletişim</h2><p data-tr="Akademik iş birliği, proje ve araştırma iletişimi için e-posta üzerinden ulaşabilirsiniz." data-en="For academic collaboration, projects and research inquiries, please contact me by email.">Akademik iş birliği, proje ve araştırma iletişimi için e-posta üzerinden ulaşabilirsiniz.</p></div>
   <a href="mailto:msefacihan@cumhuriyet.edu.tr">msefacihan@cumhuriyet.edu.tr</a>
 </section>
 </main>
 
-<footer>
-  <div class="wrap">© <span id="year"></span> Dr. Öğr. Üyesi Mehmet Sefa Cihan · Sivas Cumhuriyet Üniversitesi</div>
-</footer>
+<footer><div class="container">© <span id="year"></span> Dr. Öğr. Üyesi Mehmet Sefa Cihan · Sivas Cumhuriyet Üniversitesi</div></footer>
 
 <script>
 let currentLang=localStorage.getItem('lang')||'tr';
